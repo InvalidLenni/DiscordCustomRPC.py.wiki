@@ -1,5 +1,6 @@
-| 🔨 Setup: [[Getting-Started]] |
+| 🔨 Setup: [[Getting-Started-with-the-Setup]] |
 |-----|
+
 
 # Add assets
 1. Navigate to Richpresence (Art Assets). 
