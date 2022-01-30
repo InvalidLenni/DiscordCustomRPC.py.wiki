@@ -1,1 +1,1 @@
-<https://github.com/InvalidLenni/DiscordCustomRPC.py/projects/1>
+https://github.com/InvalidLenni/DiscordCustomRPC.py/projects/1
