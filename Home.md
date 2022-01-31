@@ -1,4 +1,4 @@
-Welcome to the DiscordCustomRPC wiki!
+Welcome to the DiscordCustomRPC.py wiki!
 
 
 ## Getting Started
